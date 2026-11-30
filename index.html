@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Documentación técnica del Jumbo Sandvik DS311: máquina 360°, manuales, planos y documentos descargables."><title>Jumbo Sandvik DS311 - Documentación Técnica</title></head>
+<body style="margin:0;background:#0f161c;color:#e8edf1;font:16px Arial,sans-serif;display:grid;min-height:100vh;place-items:center"><main style="max-width:640px;padding:32px;text-align:center"><h1>Jumbo Sandvik DS311</h1><p>Cargando el portal técnico y la vista 360°…</p><p id="status">Preparando documentación</p></main>
+<script>
+(async()=>{try{
+const count=16; const parts=[];
+for(let i=1;i<=count;i++){const n=String(i).padStart(3,'0');const r=await fetch('./site-source/part-'+n+'.txt');if(!r.ok)throw new Error('No se pudo cargar el segmento '+n);parts.push(await r.text());}
+document.open();document.write(parts.join(''));document.close();
+}catch(e){document.getElementById('status').textContent='Error al cargar la página: '+e.message;}})();
+</script></body></html>
